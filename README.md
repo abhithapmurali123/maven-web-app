@@ -23,7 +23,7 @@ Jenkins pipeline builds WAR with Maven, checks code quality with SonarQube, publ
 | Tool | Configuration |
 | --- | --- |
 | Jenkins | Port 8080 |
-| Maven | 3.9.9 |
+| Maven | 3.9.12 |
 | Java | 17 |
 | SonarQube | Port 9000, lts-community |
 | Nexus | Port 8081, 3.99.2 |
